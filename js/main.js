@@ -7,40 +7,44 @@ buttOn.addEventListener("click", () => {
 
 // funcion detecta ancho ventana
 
-window.addEventListener("resize", function () {
-  let nuevoAncho = window.innerWidth;
-  console.log(`La ventana ha cambiado de tamaño a: ${nuevoAncho}px`);
+// window.addEventListener("resize", function () {
+//   let nuevoAncho = window.innerWidth;
+//   console.log(`La ventana ha cambiado de tamaño a: ${nuevoAncho}px`);
 
-  if (nuevoAncho < 768 && nuevoAncho > 660) {
-var swiper = new Swiper(".mySwiper0", {
-  slidesPerView: 3,
-  spaceBetween: 30,
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-  },
-});
-    // console.log(`ahora sliDes es = a ${sliDes}`);
-  } else if (nuevoAncho < 660) {
-var swiper = new Swiper(".mySwiper0", {
-  slidesPerView: 2,
-  spaceBetween: 30,
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-  },
-});
-  }
-  else {
+//   if (nuevoAncho < 768 && nuevoAncho > 660) {
+// var swiper = new Swiper(".mySwiper0", {
+//   slidesPerView: 3,
+//   spaceBetween: 30,
+//   pagination: {
+//     el: ".swiper-pagination",
+//     clickable: true,
+//   },
+// });
+//     // console.log(`ahora sliDes es = a ${sliDes}`);
+//   } else if (nuevoAncho < 660) {
+// var swiper = new Swiper(".mySwiper0", {
+//   slidesPerView: 2,
+//   spaceBetween: 30,
+//   pagination: {
+//     el: ".swiper-pagination",
+//     clickable: true,
+//   },
+// });
+//   }
+//   else {
 var swiper = new Swiper(".mySwiper0", {
   slidesPerView: 4,
   spaceBetween: 30,
   pagination: {
     el: ".swiper-pagination",
     clickable: true,
+    navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev",
+  },
   },
 });
-  }})
+  // }})
 
 
 
